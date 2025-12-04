@@ -1,0 +1,86 @@
+# ============================
+#   ARQUIVOS DE PYTHON / VENV
+# ============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+.ptyhon-version
+
+# Virtualenv no Windows
+Scripts/
+Lib/
+
+# Poetry (caso use)
+.poetry/
+.pyproject.toml.venv/
+
+# ============================
+#   ROBOT FRAMEWORK
+# ============================
+# Logs e resultados
+logs/
+output.xml
+report.html
+log.html
+debug.log
+browser/
+browser-traces/
+browser/state/
+trace.json
+
+# Screenshots gerados pela Browser Library
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Arquivos temporários do Robot
+*.robot.temp
+*.resource.temp
+
+# ============================
+#   PLAYWRIGHT / BROWSER LIBRARY
+# ============================
+# Downloads automáticos de navegadores
+.playwright/
+.mse/
+.msi/
+ms-playwright/
+
+# Cache de execução da Browser Library
+browser-ws/
+browser_cache/
+
+# ============================
+#   VS CODE / IDE
+# ============================
+.vscode/
+*.code-workspace
+
+# ============================
+#   SISTEMA OPERACIONAL
+# ============================
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# ============================
+#   OUTROS
+# ============================
+# Arquivos ZIP, temporários, binários
+*.zip
+*.gz
+*.tmp
